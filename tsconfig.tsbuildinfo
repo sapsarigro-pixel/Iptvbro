@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/AccountList.tsx","./src/components/AccountModal.tsx","./src/components/ContentList.tsx","./src/components/PlayerOverlay.tsx","./src/services/iptvService.ts","./src/types/iptv.ts"],"version":"5.9.3"}

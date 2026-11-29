@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html,
+body,
+#root {
+  background: #070b10;
+  color: #edf5f7;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.iptv-focusable:focus-visible,
+.iptv-input:focus {
+  border-color: #40eadb;
+  background-color: #162838;
+  outline: none;
+}
